@@ -1,0 +1,18 @@
+Build a fully functional browser-based Snake game using HTML, CSS, and JavaScript, with no libraries or external dependencies.
+
+Deliver a single `index.html` file that I can open in a browser and play immediately.
+
+Requirements:
+- Use Canvas with a 20 × 20 grid.
+- The snake moves automatically. Support arrow keys and WASD, plus on-screen controls for mobile.
+- Spawn food randomly in an empty cell. Eating food grows the snake and adds 1 point.
+- Increase the speed slightly every 5 points, up to a reasonable limit.
+- End the game when the snake hits a wall or its own body.
+- Prevent immediate 180-degree turns, including when multiple keys are pressed between movement ticks.
+- Include Start, Pause / Resume, and Restart buttons, the current score, and a high score saved in localStorage.
+- Show a victory message when the snake fills the entire board.
+- Create a clean, responsive interface in English with a dark background, a contrasting snake, clearly visible food, and brief instructions.
+
+Verify that restarting resets the game state and speed, pausing actually stops movement, and repeated button presses cannot create multiple game loops. Arrow keys should not scroll the page during gameplay.
+
+Provide the complete code without placeholders or omitted sections. After the code, briefly explain how to run the game and where to change the starting speed and grid size.
